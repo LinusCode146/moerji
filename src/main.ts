@@ -146,7 +146,7 @@ class StoryGame {
         this.storyTextEl.appendChild(cursor);
 
         for (let i = 0; i < text.length; i++) {
-            await this.delay(2 + Math.random() * 2); // Natürlichere Geschwindigkeit 40
+            await this.delay(30 + Math.random() * 4); // Natürlichere Geschwindigkeit 40
 
             const char = text[i];
             const textNode = document.createTextNode(char);
